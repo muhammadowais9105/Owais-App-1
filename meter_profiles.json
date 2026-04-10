@@ -1,0 +1,42 @@
+{
+    "Irshad": {
+        "cid": "LA104056",
+        "name": "Irshad",
+        "prop": "Meer Muzaffar Ali",
+        "phone": "",
+        "ke_acc": "0400013715589",
+        "meter_no": "SEA78555",
+        "prev_reading": 0,
+        "prev_date": "--"
+    },
+    "Owais": {
+        "cid": "LA104057",
+        "name": "Owais",
+        "prop": "Property B",
+        "phone": "",
+        "ke_acc": "0400013715590",
+        "meter_no": "SEA78556",
+        "prev_reading": 0,
+        "prev_date": "--"
+    },
+    "Tariq": {
+        "cid": "LA104058",
+        "name": "Tariq",
+        "prop": "Property C",
+        "phone": "",
+        "ke_acc": "0400013715590",
+        "meter_no": "SEA78556",
+        "prev_reading": 0,
+        "prev_date": "--"
+    },
+    "Other": {
+        "cid": "NEW_ID",
+        "name": "Customer Name",
+        "prop": "Property Name",
+        "phone": "",
+        "ke_acc": "XXXXXXXXX",
+        "meter_no": "YYYYYYYY",
+        "prev_reading": 0,
+        "prev_date": "--"
+    }
+}
